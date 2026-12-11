@@ -131,8 +131,8 @@ Add this block to your Cline / VS Code MCP settings (e.g. `.vscode/mcp.json` or 
 
 ```
 ┌─────────────────┐       stdio       ┌─────────────────────────┐
-│  AI Assistant   │◄──────────────────►│  MCP Server (Python)   │
-│  (Cline / Claude)│  JSON-RPC 2.0    │  FastMCP                │
+│  AI Assistant   │◄─────────────────►│  MCP Server (Python)    │
+│ (Cline / Claude)│  JSON-RPC 2.0     │  FastMCP                │
 └─────────────────┘                   └─────────────────────────┘
                                                      │
                                                      ▼
@@ -143,13 +143,6 @@ Add this block to your Cline / VS Code MCP settings (e.g. `.vscode/mcp.json` or 
 ```
 
 ---
-
-## Roadmap / Next steps
-
-- [ ] Replace SQLite with PostgreSQL (`psycopg[binary]`) for production
-- [ ] Add tenant filtering (multi-company `company_id` column)
-- [ ] Add OAuth-protected transport (Streamable HTTP)
-- [ ] Add more ERP modules: purchase orders, payroll, HSE
 
 ---
 
